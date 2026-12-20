@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Impressum &amp; Datenschutz – Gero von Manstein</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <style>
+        .legal-wrap {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem 5rem;
+        }
+        .legal-back {
+            display: inline-flex;
+            align-items: center;
+            gap: .4rem;
+            font-size: .875rem;
+            color: var(--text-2);
+            margin-bottom: 2rem;
+            transition: color var(--t);
+        }
+        .legal-back:hover { color: var(--text); text-decoration: none; }
+        .legal-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -.02em;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .legal-section {
+            margin-bottom: 2.5rem;
+        }
+        .legal-section h2 {
+            font-size: .6875rem;
+            font-weight: 700;
+            letter-spacing: .07em;
+            text-transform: uppercase;
+            color: var(--text-3);
+            margin-bottom: .875rem;
+        }
+        .legal-section h3 {
+            font-size: .9375rem;
+            font-weight: 600;
+            margin-bottom: .375rem;
+            margin-top: 1.25rem;
+        }
+        .legal-section p,
+        .legal-section li {
+            font-size: .875rem;
+            color: var(--text-2);
+            line-height: 1.75;
+            margin-bottom: .5rem;
+        }
+        .legal-section ul { padding-left: 1.25rem; list-style: disc; }
+        .legal-section a { color: var(--accent); }
+        .legal-section a:hover { text-decoration: underline; }
+        .legal-highlight {
+            background: var(--bg-2);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1rem 1.25rem;
+            margin-bottom: 1rem;
+        }
+        .legal-highlight p { margin-bottom: 0; }
+    </style>
+    <script>
+        const t = localStorage.getItem("theme") ||
+            (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", t);
+    </script>
+</head>
+<body>
+
+<div class="legal-wrap">
+    <a href="/" class="legal-back">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"/>
+        </svg>
+        Zurück
+    </a>
+
+    <h1 class="legal-title">Impressum &amp; Datenschutzerklärung</h1>
+
+    <!-- ══════════════════════════════════════════════════════
+         IMPRESSUM  (§ 5 TMG)
+    ══════════════════════════════════════════════════════ -->
+    <section class="legal-section">
+        <h2>Impressum</h2>
+
+        <div class="legal-highlight">
+            <p><strong>Gero von Manstein</strong><br>
+            Privatperson – keine gewerbliche Tätigkeit<br>
+            Deutschland</p>
+        </div>
+
+        <p>
+            Diese Website ist ein privates, nicht-kommerzielles Angebot einer Einzelperson
+            und dient ausschließlich der persönlichen Darstellung (Online-Lebenslauf).
+        </p>
+
+        <h3>Kontakt</h3>
+        <p>
+            E-Mail: <a href="mailto:skiff.onion5u@icloud.com">skiff.onion5u@icloud.com</a><br>
+            LinkedIn: <a href="https://www.linkedin.com/in/gerovm/" target="_blank" rel="noopener">linkedin.com/in/gerovm</a>
+        </p>
+
+        <h3>Verantwortlich für den Inhalt (§ 55 Abs. 2 RStV)</h3>
+        <p>Gero von Manstein, Deutschland</p>
+
+        <h3>Haftungsausschluss</h3>
+        <p>
+            Die Inhalte dieser Website wurden mit größtmöglicher Sorgfalt erstellt.
+            Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte wird keine
+            Gewähr übernommen. Als Privatperson bin ich nicht verpflichtet, übermittelte
+            oder gespeicherte fremde Informationen zu überwachen.
+        </p>
+        <p>
+            Für externe Links zu fremden Websites wird keine Haftung übernommen.
+            Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich.
+        </p>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         DATENSCHUTZERKLÄRUNG  (DSGVO / BDSG)
+    ══════════════════════════════════════════════════════ -->
+    <section class="legal-section">
+        <h2>Datenschutzerklärung</h2>
+
+        <h3>1. Verantwortlicher</h3>
+        <p>
+            Verantwortlicher im Sinne der DSGVO ist:<br>
+            Gero von Manstein, Deutschland<br>
+            E-Mail: <a href="mailto:skiff.onion5u@icloud.com">skiff.onion5u@icloud.com</a>
+        </p>
+
+        <h3>2. Zugriffsbeschränkung &amp; Authentifizierung</h3>
+        <p>
+            Diese Website ist zugriffsbeschränkt. Der Inhalt (Lebenslauf) ist nur nach
+            erfolgreicher Authentifizierung über <strong>GitHub</strong>,
+            <strong>FramaGit</strong> oder <strong>openCode</strong> einsehbar. Die
+            Authentifizierung erfolgt über den Dienst <strong>Firebase Authentication</strong> von Google
+            (Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA).
+        </p>
+        <p>
+            Bei der Anmeldung werden folgende Daten vom jeweiligen Anbieter (GitHub, FramaGit bzw. openCode)
+            an Firebase übermittelt und dort gespeichert:
+        </p>
+        <ul>
+            <li>Benutzername und Anzeigename</li>
+            <li>Öffentliche E-Mail-Adresse (sofern beim Anbieter hinterlegt)</li>
+            <li>Profilbild-URL</li>
+            <li>Nutzer-ID beim jeweiligen Anbieter</li>
+        </ul>
+        <p>
+            Diese Daten werden ausschließlich zur Authentifizierung verwendet und nicht
+            an Dritte weitergegeben. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO
+            (berechtigtes Interesse an der Zugangskontrolle zu privaten Inhalten).
+        </p>
+
+        <h3>3. Hosting – GitHub Pages</h3>
+        <p>
+            Diese Website wird über <strong>GitHub Pages</strong> (GitHub Inc., 88 Colin P Kelly Jr St,
+            San Francisco, CA 94107, USA) gehostet. Beim Aufruf der Website werden durch
+            GitHub automatisch Server-Logfiles erfasst, die folgende Daten enthalten können:
+        </p>
+        <ul>
+            <li>IP-Adresse des anfragenden Rechners</li>
+            <li>Datum und Uhrzeit des Zugriffs</li>
+            <li>Name und URL der abgerufenen Datei</li>
+            <li>Browsertyp und -version, Betriebssystem</li>
+            <li>Referrer-URL</li>
+        </ul>
+        <p>
+            Die Verarbeitung erfolgt auf Basis von Art. 6 Abs. 1 lit. f DSGVO.
+            Weitere Informationen: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>.
+        </p>
+
+        <h3>4. Terminbuchung – Cloudflare Worker &amp; Nextcloud</h3>
+        <p>
+            Angemeldete Nutzer können über die Funktion „Termin buchen“ einen Termin anfragen.
+            Der Browser übermittelt dabei ausschließlich <strong>Vorname, Nachname sowie
+            Datum und Uhrzeit des gewählten Termins</strong> – per HTTPS an einen
+            <strong>Cloudflare Worker</strong> (Cloudflare, Inc., 101 Townsend St,
+            San Francisco, CA 94107, USA). Die Anfrage wird mit dem
+            Firebase-Anmelde-Token des Nutzers autorisiert. Cloudflare handelt dabei
+            ausschließlich als Auftragsverarbeiter (Art. 28 DSGVO) und leitet die Daten
+            weiter; eine dauerhafte Speicherung der Termindaten bei Cloudflare findet nicht statt.
+        </p>
+        <p>
+            Der Worker ermittelt anhand des Anmelde-Tokens die <strong>E-Mail-Adresse</strong> und
+            den <strong>Benutzernamen</strong> aus dem öffentlichen Profil des jeweiligen
+            Anmelde-Anbieters (GitHub, FramaGit bzw. openCode) und übermittelt Vorname,
+            Nachname, E-Mail-Adresse und Benutzername an einen <strong>selbst betriebenen
+            Nextcloud-Server</strong>, in dessen Kalender die Terminanfrage abgelegt wird.
+            Anschließend versendet er eine Bestätigungs-E-Mail an die ermittelte Adresse.
+            Die Termindaten werden dort bis zur Durchführung des Termins bzw. bis zum
+            Widerruf gespeichert.
+            Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Durchführung des angefragten
+            Termins) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der
+            Terminorganisation).
+        </p>
+        <p>
+            Die Nutzung der Terminbuchung ist freiwillig; ohne Buchung werden keine
+            Termindaten verarbeitet. E-Mail-Adresse und Benutzername werden nicht im Browser
+            gespeichert – sie werden erst durch den Cloudflare Worker aus dem jeweiligen
+            Anbieter-Profil ermittelt. Die im Terminbuchungsformular eingegebenen Daten
+            (Vor- und Nachname) werden nicht im Browser gespeichert, sondern direkt an den
+            Cloudflare Worker übermittelt. Verfügt das Anmeldekonto über keine
+            E-Mail-Adresse, ist eine Terminbuchung nicht möglich.
+        </p>
+
+        <h3>5. LinkedIn-Daten (Member Data Portability API)</h3>
+        <p>
+            Für angemeldete Besucher werden die Berufsdaten des Seitenbetreibers (berufliche
+            Stationen, Ausbildung, ehrenamtliches Engagement, Zertifizierungen) sowie dessen
+            öffentliche Beiträge über die offizielle <strong>Member Data Portability API</strong>
+            von LinkedIn abgerufen. Die Abfrage erfolgt serverseitig über einen
+            <strong>Cloudflare Worker</strong>; die abgerufenen Daten werden in
+            <strong>Cloudflare KV</strong> zwischengespeichert und ausschließlich angemeldeten
+            Besuchern angezeigt. Eine Speicherung dieser Daten im Browser des Besuchers findet
+            nicht statt.
+        </p>
+        <p>
+            Anbieter des Dienstes ist die LinkedIn Ireland Unlimited Company (Wilton Place,
+            Dublin 2, Irland). Beim Anklicken eines LinkedIn-Tags oder eines Beitrags wird die
+            Website verlassen; für die weitere Verarbeitung gelten die Datenschutzbestimmungen
+            von LinkedIn. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse
+            an der Darstellung des beruflichen Profils).
+        </p>
+
+        <h3>6. Datenbank – Firebase Firestore</h3>
+        <p>
+            Die Inhalte des Lebenslaufs werden in <strong>Google Firebase Firestore</strong>
+            gespeichert (Google LLC, USA). Der Zugriff auf diese Daten ist ausschließlich
+            nach erfolgreicher Authentifizierung möglich. Es werden keine personenbezogenen
+            Daten der Besucher in Firestore gespeichert.
+        </p>
+
+        <h3>7. Webanalyse – Google Analytics 4 (Firebase)</h3>
+        <p>
+            Diese Website verwendet <strong>Google Analytics 4</strong> über Firebase
+            (Google LLC, USA). Dabei werden folgende Daten erhoben:
+        </p>
+        <ul>
+            <li>Anonymisierte IP-Adresse</li>
+            <li>Gerättyp, Betriebssystem, Browser</li>
+            <li>Ungefähre geografische Herkunft (Land, Stadt)</li>
+            <li>Seitenaufrufe und Nutzungsdauer</li>
+            <li>Benutzerdefinierte Ereignisse (Anmeldung, Seitenabschnitte)</li>
+        </ul>
+        <p>
+            Die Daten werden anonymisiert erhoben und nicht mit personenbezogenen Daten
+            verknüpft. IP-Adressen werden vor der Speicherung gekürzt.
+            Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der
+            Analyse der Websitenutzung).
+        </p>
+        <p>
+            Weitere Informationen: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Datenschutzerklärung</a>.
+        </p>
+
+        <h3>8. Datenübermittlung in Drittländer</h3>
+        <p>
+            Daten werden an Server in den USA übermittelt (GitHub, Google/Firebase, Cloudflare).
+            Google LLC und Cloudflare, Inc. sind unter dem EU-US Data Privacy Framework
+            zertifiziert, was ein angemessenes Datenschutzniveau gewährleistet (Art. 45 DSGVO).
+            Die Abfrage der LinkedIn-Daten (Ziffer 5) erfolgt bei der LinkedIn Ireland
+            Unlimited Company (Irland) bzw. verbundenen Unternehmen.
+        </p>
+
+        <h3>9. Betroffenenrechte</h3>
+        <p>Sie haben das Recht auf:</p>
+        <ul>
+            <li>Auskunft über Ihre gespeicherten Daten (Art. 15 DSGVO)</li>
+            <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO)</li>
+            <li>Löschung Ihrer Daten (Art. 17 DSGVO)</li>
+            <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+            <li>Widerspruch gegen die Verarbeitung (Art. 21 DSGVO)</li>
+            <li>Beschwerde bei einer Aufsichtsbehörde (Art. 77 DSGVO)</li>
+        </ul>
+        <p>
+            Zur Ausübung Ihrer Rechte wenden Sie sich an:
+            <a href="mailto:skiff.onion5u@icloud.com">skiff.onion5u@icloud.com</a>
+        </p>
+        <p>
+            Zuständige Aufsichtsbehörde:<br>
+            Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg<br>
+            <a href="https://www.baden-wuerttemberg.datenschutz.de" target="_blank" rel="noopener">www.baden-wuerttemberg.datenschutz.de</a>
+        </p>
+
+        <h3>10. Cookies &amp; lokale Speicherung</h3>
+        <p>
+            Diese Website verwendet keine Tracking-Cookies. Es wird ausschließlich
+            <code>localStorage</code> des Browsers verwendet, um Ihre Präferenzen
+            (Farbschema, Sprache) zu speichern. Diese Daten verlassen Ihr Gerät nicht.
+            Die im Terminbuchungsformular eingegebenen Daten werden nicht im Browser
+            gespeichert, sondern direkt an den Cloudflare Worker übermittelt.
+        </p>
+
+        <h3>11. Aktualität dieser Erklärung</h3>
+        <p>Stand: Dezember 2026</p>
+    </section>
+</div>
+
+</body>
+</html>
